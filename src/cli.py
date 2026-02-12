@@ -134,6 +134,8 @@ def info():
     """Show system information."""
     from src.core.config import detect_hardware
 
+import utils.transport
+import utils.session
     hw = detect_hardware()
 
     console.print("[bold]System Information:[/bold]")
